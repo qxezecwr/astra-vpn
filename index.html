@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Astra VPN for Samsung Smart TV</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css"></head>
+<body><header><a class="brand" href="index.html"><img alt="" src="icon.png">Astra VPN</a><nav><a href="#setup">Setup</a><a href="privacy.html">Privacy</a></nav></header>
+<main><section class="hero"><div><div class="tag">Samsung Smart TV · Tizen</div>
+<h1>Your VPN, on your TV remote.</h1>
+<p>Choose a profile, connect your home Linux gateway and check your public IP from the sofa. Astra VPN requires a separate Astra Gateway and your own VPN configuration.</p>
+<div class="links"><a class="primary" href="#setup">How it works</a><a href="privacy.html">Privacy policy →</a></div></div>
+<img src="screen.jpg" alt="Astra VPN home screen showing a disconnected gateway and profile controls in Russian"></section>
+<section class="steps" aria-label="Getting started">
+<article><div class="tag">01 / Network</div><h2>Set up your gateway</h2><p>Run Astra Gateway on Linux and set it as the TV’s default IPv4 router.</p></article>
+<article><div class="tag">02 / Profiles</div><h2>Bring your connection</h2><p>Enter the gateway’s HTTPS address and token. Import a WireGuard, OpenVPN or Xray profile.</p></article>
+<article><div class="tag">03 / Remote</div><h2>Connect from the TV</h2><p>Press Connect to start the tunnel on the gateway. Disconnect before exiting if you want to stop it.</p></article>
+</section>
+<section id="setup"><h2>Before you start</h2>
+<details open><summary>What do I need?</summary><p>The preview targets Samsung TVs running Tizen 6.0 or later. The current interface is in Russian. You need a trusted Linux gateway with an HTTPS certificate your TV accepts and a separate VPN account or server configuration. This website does not sell subscriptions.</p></details>
+<details><summary>Which traffic uses the VPN?</summary><p>The gateway controls routed traffic. Installing the TV app alone does not change your network route. Check the TV’s gateway settings, DNS, IPv6 and routing rules before relying on the connection.</p></details>
+<details><summary>How can I get help?</summary><p>Ask a general question on <a href="https://github.com/qxezecwr/astra-vpn/issues">GitHub Issues</a>. Posts are public. Never include a VPN profile, IP address, personal information, password, key, token or subscription link.</p></details></section></main>
+<footer><span>Astra VPN · Preview</span><a href="privacy.html">Privacy policy</a></footer></body></html>
